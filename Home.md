@@ -2,7 +2,7 @@
 
 ***
 
-**This wiki will contain two major sections:  **
+This wiki will contain two major sections:  
 1: How to use this program.  
 2: Documentation on the inner workings of the program.  
 
